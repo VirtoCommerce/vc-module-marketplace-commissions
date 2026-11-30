@@ -6,7 +6,7 @@
 
   <platformVersion>3.1095.0</platformVersion>
   <dependencies>
-    <dependency id="VirtoCommerce.MarketplaceVendor" version="3.1002.0-alpha.1040" />
+    <dependency id="VirtoCommerce.MarketplaceVendor" version="3.1002.0" />
   </dependencies>
 
   <title>VirtoCommerce MarketplaceCommissions extension module.</title>
