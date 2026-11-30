@@ -35,7 +35,7 @@ import { onMounted, ref } from "vue";
 
 // legacy fees: the commissions workspace, a list of the two commission kinds (opened from the main menu)
 defineBlade({
-  url: "/marketplace-commissions",
+  url: "/fees",
   name: "MarketplaceCommissionsFees",
   isWorkspace: true,
   permissions: ["operator:commissions"],
